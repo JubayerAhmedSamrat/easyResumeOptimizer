@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Resume Optimizer</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.9.0/dist/tf.min.js"></script>
+
+</head>
+<body>
+  <div class="container">
+    <h1>AI Resume Optimizer</h1>
+    <p>Paste your resume below and click "Enhance Resume" to improve it instantly.</p>
+
+    <textarea id="resumeInput" placeholder="Paste your resume here..."></textarea>
+
+    <button id="enhanceBtn">Enhance Resume</button>
+
+    <h2>Optimized Resume</h2>
+    <textarea id="resumeOutput" readonly></textarea>
+
+    <button id="copyBtn">Copy to Clipboard</button>
+
+    <div class="premium">
+      <p>Upgrade for PDF export, unlimited enhancements, and cover letter suggestions!</p>
+      <button id="payBtn">Upgrade $5/month</button>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
